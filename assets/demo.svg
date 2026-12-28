@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="380" viewBox="0 0 980 380">
+<rect width="100%" height="100%" rx="10" fill="#0d1117"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f56"/><circle cx="46" cy="22" r="6" fill="#ffbd2e"/><circle cx="68" cy="22" r="6" fill="#27c93f"/>
+<text x="88" y="27" font-family="monospace" font-size="13" fill="#8b949e">formforge demo</text>
+<text x="16" y="58" font-family="monospace" font-size="12.5" fill="#3fb950">Created form: customer_satisfaction — Customer Satisfaction Survey (10 fields)</text>
+<text x="16" y="78" font-family="monospace" font-size="12.5" fill="#3fb950">Submitted resp-000001 at 2026-12-28T12:06:06.726116Z</text>
+<text x="16" y="98" font-family="monospace" font-size="12.5" fill="#3fb950">Submitted resp-000002 at 2026-12-28T12:06:06.727083Z</text>
+<text x="16" y="118" font-family="monospace" font-size="12.5" fill="#3fb950">Submitted resp-000003 at 2026-12-28T12:06:06.727850Z</text>
+<text x="16" y="138" font-family="monospace" font-size="12.5" fill="#3fb950">Submitted resp-000004 at 2026-12-28T12:06:06.728640Z</text>
+<text x="16" y="158" font-family="monospace" font-size="12.5" fill="#3fb950">Submitted resp-000005 at 2026-12-28T12:06:06.729408Z</text>
+<text x="16" y="178" font-family="monospace" font-size="12.5" fill="#3fb950">Submitted resp-000006 at 2026-12-28T12:06:06.730294Z</text>
+<text x="16" y="198" font-family="monospace" font-size="12.5" fill="#e6edf3"></text>
+<text x="16" y="218" font-family="monospace" font-size="12.5" fill="#e6edf3">Form: customer_satisfaction — Customer Satisfaction Survey</text>
+<text x="16" y="238" font-family="monospace" font-size="12.5" fill="#e6edf3">Responses: 6</text>
+<text x="16" y="258" font-family="monospace" font-size="12.5" fill="#e6edf3">Completion rate: 100.00%</text>
+<text x="16" y="278" font-family="monospace" font-size="12.5" fill="#e6edf3">  name (text): answered=6 unique=6</text>
+<text x="16" y="298" font-family="monospace" font-size="12.5" fill="#e6edf3">  email (email): answered=6 unique=6</text>
+<text x="16" y="318" font-family="monospace" font-size="12.5" fill="#e6edf3">  age (integer): count=6 mean=39.50 min=28 max=52 median=39.00</text>
+<text x="16" y="338" font-family="monospace" font-size="12.5" fill="#e6edf3">  spend (decimal): count=6 mean=118.21 min=59.5 max=210.0 median=109.90</text>
+<text x="16" y="358" font-family="monospace" font-size="12.5" fill="#e6edf3">  overall (rating): count=6 mean=3.83 min=2 max=5 median=4.00</text>
+</svg>
