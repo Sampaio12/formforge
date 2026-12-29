@@ -1,0 +1,86 @@
+$ python3 -m formforge demo
+Created form: customer_satisfaction — Customer Satisfaction Survey (10 fields)
+Submitted resp-000001 at 2026-12-28T12:06:06.021015Z
+Submitted resp-000002 at 2026-12-28T12:06:06.021976Z
+Submitted resp-000003 at 2026-12-28T12:06:06.023114Z
+Submitted resp-000004 at 2026-12-28T12:06:06.024080Z
+Submitted resp-000005 at 2026-12-28T12:06:06.024777Z
+Submitted resp-000006 at 2026-12-28T12:06:06.025505Z
+
+Form: customer_satisfaction — Customer Satisfaction Survey
+Responses: 6
+Completion rate: 100.00%
+  name (text): answered=6 unique=6
+  email (email): answered=6 unique=6
+  age (integer): count=6 mean=39.50 min=28 max=52 median=39.00
+  spend (decimal): count=6 mean=118.21 min=59.5 max=210.0 median=109.90
+  overall (rating): count=6 mean=3.83 min=2 max=5 median=4.00
+  channel (choice): search=1 (16.67%), friend=2 (33.33%), social=1 (16.67%), store=1 (16.67%), other=1 (16.67%)
+  features (multichoice): delivery=2, pickup=2, loyalty=2, support=1, app=2
+  recommend (boolean): true=4 (66.67%) false=2 (33.33%)
+  visit_date (date): answered=6 unique=6
+  comments (longtext): answered=6 unique=6
+
+CSV export:
+id,submitted_at,name,email,age,spend,overall,channel,features,recommend,visit_date,comments
+resp-000001,2026-12-28T12:06:06.021015Z,Ana Silva,ana@example.com,34,129.9,5,friend,delivery; loyalty,true,2026-12-20,Fast delivery and friendly staff.
+resp-000002,2026-12-28T12:06:06.021976Z,Bruno Costa,bruno@example.com,41,59.5,4,search,pickup,true,2026-12-21,Good value for money.
+resp-000003,2026-12-28T12:06:06.023114Z,Carla Mendes,carla@example.com,28,210.0,5,social,delivery; app; support,true,2026-12-22,The app is excellent.
+resp-000004,2026-12-28T12:06:06.024080Z,Diego Ramos,diego@example.com,52,89.9,3,store,loyalty,false,2026-12-23,Queues were long at peak time.
+resp-000005,2026-12-28T12:06:06.024777Z,Elisa Prado,elisa@example.com,37,145.75,4,friend,pickup; app,true,2026-12-24,Would come back again.
+resp-000006,2026-12-28T12:06:06.025505Z,Fabio Nunes,fabio@example.com,45,74.2,2,other,,false,2026-12-26,Support took too long to answer.
+
+$ python3 -m formforge --store data.json init
+Created store: /tmp/tmp5lm03sm1/data.json
+
+$ python3 -m formforge --store data.json form-create examples/sample-form.json
+Created form: customer_satisfaction — Customer Satisfaction Survey
+
+$ python3 -m formforge --store data.json respond customer_satisfaction --import-file examples/sample-responses.json
+Imported 6 response(s) into customer_satisfaction
+
+$ python3 -m formforge --store data.json stats customer_satisfaction
+Form: customer_satisfaction — Customer Satisfaction Survey
+Responses: 6
+Completion rate: 100.00%
+  name (text): answered=6 unique=6
+  email (email): answered=6 unique=6
+  age (integer): count=6 mean=39.50 min=28 max=52 median=39.00
+  spend (decimal): count=6 mean=118.21 min=59.5 max=210.0 median=109.90
+  overall (rating): count=6 mean=3.83 min=2 max=5 median=4.00
+  channel (choice): search=1 (16.67%), friend=2 (33.33%), social=1 (16.67%), store=1 (16.67%), other=1 (16.67%)
+  features (multichoice): delivery=2, pickup=2, loyalty=2, support=1, app=2
+  recommend (boolean): true=4 (66.67%) false=2 (33.33%)
+  visit_date (date): answered=6 unique=6
+  comments (longtext): answered=6 unique=6
+
+$ python3 -m formforge --store data.json export customer_satisfaction md
+# Customer Satisfaction Survey
+
+Tell us how we did so we can serve you better.
+
+## Summary
+
+- Responses: 6
+- Completion rate: 100.00%
+- name (text): answered=6 unique=6
+- email (email): answered=6 unique=6
+- age (integer): count=6 mean=39.50 min=28 max=52 median=39.00
+- spend (decimal): count=6 mean=118.21 min=59.5 max=210.0 median=109.90
+- overall (rating): count=6 mean=3.83 min=2 max=5 median=4.00
+- channel (choice): search=1, friend=2, social=1, store=1, other=1
+- features (multichoice): delivery=2, pickup=2, loyalty=2, support=1, app=2
+- recommend (boolean): true=4 (66.67%) false=2 (33.33%)
+- visit_date (date): answered=6 unique=6
+- comments (longtext): answered=6 unique=6
+
+## Responses
+
+| id | submitted_at | name | email | age | spend | overall | channel | features | recommend | visit_date | comments |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| resp-000001 | 2026-12-28T12:06:06.288598Z | Ana Silva | ana@example.com | 34 | 129.9 | 5 | friend | delivery; loyalty | true | 2026-12-20 | Fast delivery and friendly staff. |
+| resp-000002 | 2026-12-28T12:06:06.289509Z | Bruno Costa | bruno@example.com | 41 | 59.5 | 4 | search | pickup | true | 2026-12-21 | Good value for money. |
+| resp-000003 | 2026-12-28T12:06:06.290157Z | Carla Mendes | carla@example.com | 28 | 210.0 | 5 | social | delivery; app; support | true | 2026-12-22 | The app is excellent. |
+| resp-000004 | 2026-12-28T12:06:06.290724Z | Diego Ramos | diego@example.com | 52 | 89.9 | 3 | store | loyalty | false | 2026-12-23 | Queues were long at peak time. |
+| resp-000005 | 2026-12-28T12:06:06.291299Z | Elisa Prado | elisa@example.com | 37 | 145.75 | 4 | friend | pickup; app | true | 2026-12-24 | Would come back again. |
+| resp-000006 | 2026-12-28T12:06:06.291897Z | Fabio Nunes | fabio@example.com | 45 | 74.2 | 2 | other |  | false | 2026-12-26 | Support took too long to answer. |

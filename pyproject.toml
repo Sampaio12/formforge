@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "formforge"
+version = "1.0.0"
+description = "Local form & survey engine: define forms in JSON, validate responses, compute statistics and export reports — standard library only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Marcelo Sampaio" }]
+keywords = ["forms", "surveys", "validation", "cli", "json", "statistics"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+formforge = "formforge.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["formforge*"]
